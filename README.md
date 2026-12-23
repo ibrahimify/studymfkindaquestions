@@ -8,23 +8,11 @@ This was made for learning purposes to deal with the shitty questions professors
   </a>
 </p>
 <p align="center">
-  <sub>No Git needed. Click to download the ZIP, unzip it, and open <code>STUDY_MF KIND OF QUESTIONS.html</code> in your browser.</sub>
+  <sub>No Git needed. Click to download the ZIP, unzip it, and open <code>STUDY_MF KIND OF QUESTIONS.html</code> in your browser.</sub></br>
+  <sub>Read <code>how to use the tool.txt</code> attached in the zip or read the steps below.</sub>
+  
 </p>
 
----
-
-## Question Types (`AoN` & `RelA`)
-
-- The following task types may occur.
-  - **`AoN`**: All-or-nothing questions. Mark all correct answers. Points are awarded only if all correct answers are selected.
-  - **`RelA`**: Relation analysis. Answer the question based on the following key. Mark at most one letter per statement.
-    - **`A (+ -)`**: The first part of the statement is true, the second part is false.
-    - **`B (- +)`**: The first part is false, the second part is true.
-    - **`C (+ + -)`**: Both parts are true, but the implication itself is false.
-    - **`D (+ + +)`**: Both parts are true, and the implication is also true.
-    - **`E (- -)`**: Both parts are false.
-
----
 
 ## How to Use
 
@@ -41,10 +29,11 @@ id: A unique string identifier (e.g., "q_topic_1") (make sure each id differs fr
 ```
 
 ### Step 3
-Attach the mock exam so it can understand what kind of confusing things professor yse to confuses you.
+Attach the mock exam so it can understand what kind of confusing things professor use to confuses you.
 
 ### Step 4
 Since it will remember the above command, cos LLMs are smart (unlike you (until now)),
+
 Give 2 SLIDES and a prompt:
 
 ```text
@@ -55,4 +44,19 @@ Hey, could you extract these PDFs and make 40 questions based on the above forma
 
 ---
 
-If you like my effort, at least leave a ⭐ star on this repo.
+## Question Types (`AoN` & `RelA`)
+
+- The following task types may occur.
+  - **`AoN`**: All-or-nothing questions. Mark all correct answers. Points are awarded only if all correct answers are selected.
+  - **`RelA`**: Relation analysis. Answer the question based on the following key. Mark at most one letter per statement.
+    - **`A (+ -)`**: The first part of the statement is true, the second part is false.
+    - **`B (- +)`**: The first part is false, the second part is true.
+    - **`C (+ + -)`**: Both parts are true, but the implication itself is false.
+    - **`D (+ + +)`**: Both parts are true, and the implication is also true.
+    - **`E (- -)`**: Both parts are false.
+
+
+
+---
+
+If you like the effort, at least leave a ⭐ star on this repo.
