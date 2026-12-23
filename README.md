@@ -1,6 +1,6 @@
 # Exam Dashboard
 
-This tool was made for learning purposes — to tackle the shitty, confusing questions professors write that feel like they're testing your luck rather than your knowledge. Built especially for the Software Engineering course at BME.
+This was made for learning purposes to deal with the shitty questions professors make to confuse us and test our luck rather than our knowledge. Especially for the Software Engineering course at BME.
 
 <p align="center">
   <a href="https://github.com/ibrahimify/studymfkindaquestions/archive/refs/heads/main.zip">
@@ -8,7 +8,7 @@ This tool was made for learning purposes — to tackle the shitty, confusing que
   </a>
 </p>
 <p align="center">
-  <sub>No Git needed — click to download the ZIP, unzip it, and open <code>STUDY_MF KIND OF QUESTIONS.html</code> in your browser.</sub>
+  <sub>No Git needed. Click to download the ZIP, unzip it, and open <code>STUDY_MF KIND OF QUESTIONS.html</code> in your browser.</sub>
 </p>
 
 ---
@@ -17,7 +17,7 @@ This tool was made for learning purposes — to tackle the shitty, confusing que
 
 - The following task types may occur.
   - **`AoN`**: All-or-nothing questions. Mark all correct answers. Points are awarded only if all correct answers are selected.
-  - **`RelA`**: Relation analysis. Answer the question based on the following key. Mark at most one letter per statement!
+  - **`RelA`**: Relation analysis. Answer the question based on the following key. Mark at most one letter per statement.
     - **`A (+ -)`**: The first part of the statement is true, the second part is false.
     - **`B (- +)`**: The first part is false, the second part is true.
     - **`C (+ + -)`**: Both parts are true, but the implication itself is false.
@@ -54,4 +54,4 @@ Hey, could you extract these PDFs and make 40 questions based on the above forma
 
 ---
 
-If you like my effort, at least leave a ⭐ star on this repo!
+If you like my effort, at least leave a star on this repo.
