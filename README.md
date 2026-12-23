@@ -2,7 +2,7 @@
 
 This was made for learning purposes to deal with the shitty questions professors make to confuse us and test our luck rather than our knowledge. Especially for the Software Engineering course at BME.
 
-Follow 4 simple steps below to turn your slides into exam-style questions and test your knowledge just like professors do in the exam.
+Follow 4 simple steps below to turn your slides into exam style questions and test your knowledge just like professors do in the exam.
 
 <p align="center">
   <a href="https://github.com/ibrahimify/studymfkindaquestions/archive/refs/heads/main.zip">
